@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our Menu | Tasty Bites</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <header class="site-header"><div class="container header-content">
+    <a class="brand" href="../index.html">Tasty <span>Bites</span></a>
+    <button class="nav-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false">Menu</button>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="../index.html">Home</a><a class="active" href="menu.html">Menu</a>
+      <a href="about.html">About</a><a href="contact.html">Contact</a>
+      <a class="cart-link" href="cart.html">Cart <span class="cart-count">0</span></a>
+    </nav>
+  </div></header>
+  <main class="container page-main">
+    <div class="page-heading"><p class="eyebrow">Made fresh for you</p><h1>Our Menu</h1><p>Find something delicious, whatever you're in the mood for.</p></div>
+    <div class="menu-controls">
+      <label class="sr-only" for="menu-search">Search menu</label>
+      <input id="menu-search" type="search" placeholder="Search food...">
+      <label class="sr-only" for="category-filter">Filter by category</label>
+      <select id="category-filter"><option value="All">All categories</option></select>
+    </div>
+    <div class="food-grid" id="menu-foods"></div>
+    <p class="empty-message" id="menu-empty" hidden>No dishes match your search. Try another word or category.</p>
+  </main>
+  <footer class="site-footer"><div class="container footer-content">
+    <div><a class="brand brand-light" href="../index.html">Tasty <span>Bites</span></a><p>Good food, made easy.</p></div>
+    <div><h3>Contact</h3><p>hello@tastybites.example<br>+91 98765 43210</p></div>
+    <p class="copyright">2025 Tasty Bites. Made for food lovers.</p>
+  </div></footer>
+  <script src="../js/data.js"></script><script src="../js/app.js"></script>
+</body>
+</html>

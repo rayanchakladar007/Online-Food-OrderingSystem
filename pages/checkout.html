@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Checkout | Tasty Bites</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <header class="site-header"><div class="container header-content">
+    <a class="brand" href="../index.html">Tasty <span>Bites</span></a>
+    <button class="nav-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false">Menu</button>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="../index.html">Home</a><a href="menu.html">Menu</a><a href="about.html">About</a>
+      <a href="contact.html">Contact</a><a class="cart-link" href="cart.html">Cart <span class="cart-count">0</span></a>
+    </nav>
+  </div></header>
+  <main class="container page-main">
+    <div class="page-heading"><p class="eyebrow">One last step</p><h1>Checkout</h1></div>
+    <div class="checkout-layout">
+      <form id="checkout-form" class="form-card">
+        <h2>Delivery details</h2>
+        <label for="customer-name">Full name</label><input id="customer-name" name="name" type="text" required>
+        <label for="customer-phone">Mobile number</label><input id="customer-phone" name="phone" type="tel" inputmode="tel" required pattern="[0-9]{10}">
+        <label for="customer-email">Email address</label><input id="customer-email" name="email" type="email" required>
+        <label for="customer-address">Delivery address</label><textarea id="customer-address" name="address" rows="3" required></textarea>
+        <fieldset><legend>Payment method</legend>
+          <label class="radio-label"><input type="radio" name="payment" value="Cash on Delivery" checked> Cash on Delivery</label>
+          <label class="radio-label"><input type="radio" name="payment" value="Online Payment"> Online Payment (demo option)</label>
+        </fieldset>
+        <button class="button button-wide" type="submit">Place order</button>
+      </form>
+      <aside class="summary-card"><h2>Order summary</h2><div id="checkout-summary"></div></aside>
+    </div>
+  </main>
+  <div id="order-confirmation" class="confirmation-modal" role="dialog" aria-modal="true" aria-labelledby="confirmation-title" aria-describedby="confirmation-message" hidden>
+    <div class="confirmation-dialog">
+      <h2 id="confirmation-title">Thank You for Ordering with Tasty Bites!</h2>
+      <p id="confirmation-message">Your order has been placed successfully. Your delicious food is on its way!</p>
+      <div class="confirmation-details">
+        <p>Order ID: <strong id="confirmation-order-id"></strong></p>
+        <p>Total amount: <strong id="confirmation-total"></strong></p>
+      </div>
+      <button id="continue-shopping" class="button button-wide" type="button">Continue Shopping</button>
+    </div>
+  </div>
+  <footer class="site-footer"><div class="container footer-content">
+    <div><a class="brand brand-light" href="../index.html">Tasty <span>Bites</span></a><p>Good food, made easy.</p></div>
+    <div><h3>Contact</h3><p>hello@tastybites.example<br>+91 98765 43210</p></div>
+    <p class="copyright">2025 Tasty Bites. Made for food lovers.</p>
+  </div></footer>
+  <script src="../js/data.js"></script><script src="../js/app.js"></script>
+</body>
+</html>
